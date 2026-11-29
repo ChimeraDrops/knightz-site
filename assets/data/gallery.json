@@ -28,6 +28,30 @@
     "contain": true
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_apple_seasons_1129.jpg",
+    "caption": "Cultivated apple tree built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_combat_block_1129.jpg",
+    "caption": "The player character blocks a brigand's swing with a round shield in the combat demo, sparks flying from the clash",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hall_longhouses_1014.jpg",
+    "caption": "Timber and daub hall with a thatched roof, built from kit pieces in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_reed_bank_1023.jpg",
+    "caption": "Reed beds and trees along a river bank, environment test map",
+    "size": "wide"
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog62_stopped_swings_1126.png",
     "caption": "Brigand parry recoils and the pause after a stopped swing, Dev Log #62",
@@ -1083,12 +1107,6 @@
     "contain": true
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_reed_bank_1023.jpg",
-    "caption": "Reed beds and trees along a river bank, environment test map",
-    "size": "wide"
-  },
-  {
     "group": "Animation",
     "src": "assets/img/gallery/devlog29_hf1_clip_status_1021.png",
     "caption": "Female movement set: clip status for all seven weapon sets, Dev Log #29",
@@ -1328,11 +1346,5 @@
     "src": "assets/img/gallery/devlog21_jog_arms_1013.jpg",
     "caption": "Jog with the hands in front of the shoulders, Dev Log #21",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_hall_longhouses_1014.jpg",
-    "caption": "Timber and daub hall with a thatched roof, built from kit pieces in Unreal",
-    "size": "wide"
   }
 ]
