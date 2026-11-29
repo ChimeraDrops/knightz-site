@@ -1,6 +1,20 @@
 [
   {
     "group": "Characters",
+    "src": "assets/img/gallery/devlog64_offence_runs_1128.png",
+    "caption": "Test fight results as each offence rule was added, Dev Log #64",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog64_two_at_a_time_1128.png",
+    "caption": "Two brigands at a time, with a reserve who swaps in, Dev Log #64",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Characters",
     "src": "assets/img/gallery/devlog63_hud_in_game_1127.png",
     "caption": "Bronze brooch HUD checks in game, Dev Log #63",
     "size": "wide",

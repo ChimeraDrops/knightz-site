@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-11-28-owain-takes-the-fight-to-them",
+    "title": "Dev Log #64: Owain takes the fight to them",
+    "date": "2026-11-28",
+    "summary": "New offence rules reward attacking and punish button mashing. Only two brigands fight at once while a third waits to swap in. Brigands no longer circle or jump, and heads stay visible in close views.",
+    "tags": [
+      "combat",
+      "ai",
+      "gameplay"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-11-27-the-brooch-goes-in-and-the-brigand-feels-the-cut",
     "title": "Dev Log #63: The brooch goes in and the brigand feels the cut",
     "date": "2026-11-27",
