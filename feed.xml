@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #65: The demo gets a front door</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-29-the-demo-gets-a-front-door</link>
+<guid isPermaLink="false">2026-11-29-the-demo-gets-a-front-door</guid>
+<pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+<description>The combat demo now runs from a title screen to a win or lose screen, with menu art and a pause menu. Button mashing costs stamina and time, nobody leaves the ground, and a killing cut slows the game for a moment.</description>
+</item>
+<item>
 <title>Dev Log #64: Owain takes the fight to them</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-28-owain-takes-the-fight-to-them</link>
 <guid isPermaLink="false">2026-11-28-owain-takes-the-fight-to-them</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-10-29-the-ox-walks-and-the-roman-city-falls</guid>
 <pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate>
 <description>The ox is the first animal rigged and animated, with walk and trot timed from published cattle studies, idle and grazing sets, and a cow on the same skeleton, both in Unreal. A Roman ruin kit replaced over 15,000 stand-ins, and every remaining prop on the list was built.</description>
-</item>
-<item>
-<title>Dev Log #35: A hundred props and the Roman road</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-10-28-a-hundred-props-and-the-roman-road</link>
-<guid isPermaLink="false">2026-10-28-a-hundred-props-and-the-roman-road</guid>
-<pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate>
-<description>About 100 new period props, a chapel set, the dead and bones made from images, 15 new materials and 9 decals replaced the grey boxes in the hub. Watling Street was built as a road kit and laid with Roman tombstones along its verge.</description>
 </item>
 </channel></rss>

@@ -1,6 +1,25 @@
 [
   {
     "group": "Characters",
+    "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
+    "caption": "Owain against two brigands in the combat demo clearing, Dev Log #65",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog65_demo_flow_1129.png",
+    "caption": "Combat demo screens, mash penalties and the sever camera, Dev Log #65",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog65_sever_reaction_1127.jpg",
+    "caption": "The brigand's arm sever reaction on the test floor, Dev Log #65",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
     "src": "assets/img/gallery/devlog64_offence_runs_1128.png",
     "caption": "Test fight results as each offence rule was added, Dev Log #64",
     "size": "wide",

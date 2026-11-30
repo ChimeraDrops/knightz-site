@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-11-29-the-demo-gets-a-front-door",
+    "title": "Dev Log #65: The demo gets a front door",
+    "date": "2026-11-29",
+    "summary": "The combat demo now runs from a title screen to a win or lose screen, with menu art and a pause menu. Button mashing costs stamina and time, nobody leaves the ground, and a killing cut slows the game for a moment.",
+    "tags": [
+      "combat",
+      "ui",
+      "gameplay"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-11-28-owain-takes-the-fight-to-them",
     "title": "Dev Log #64: Owain takes the fight to them",
     "date": "2026-11-28",
