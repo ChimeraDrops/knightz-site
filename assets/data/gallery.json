@@ -19,6 +19,36 @@
     "size": "wide"
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_plum_seasons_1130.jpg",
+    "caption": "Cultivated plum built in Blender, shown in spring blossom, summer leaf, autumn colour and winter",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hall_firelight_1031.jpg",
+    "caption": "Inside the aisled hall, lit by the long hearth, with benches, wall shields and the high table",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_outfits_1026.jpg",
+    "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_pasture_fields_1030.jpg",
+    "caption": "Grazed pasture with a lone oak, rising to crop fields and a track on the environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
+    "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
+    "size": "wide"
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog64_offence_runs_1128.png",
     "caption": "Test fight results as each offence rule was added, Dev Log #64",
@@ -316,28 +346,10 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_hall_firelight_1031.jpg",
-    "caption": "Inside the aisled hall, lit by the long hearth, with benches, wall shields and the high table",
-    "size": "wide"
-  },
-  {
     "group": "Arms and armour",
     "src": "assets/img/gallery/arms_spears_bow.jpg",
     "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
     "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/home_outfits_1026.jpg",
-    "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_pasture_fields_1030.jpg",
-    "caption": "Grazed pasture with a lone oak, rising to crop fields and a track on the environment test map in Unreal",
-    "size": "wide"
   },
   {
     "group": "Tools",
@@ -1158,12 +1170,6 @@
     "caption": "Female movement set: clip status for the first two weapon sets, Dev Log #28",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
-    "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
-    "size": "wide"
   },
   {
     "group": "World",
