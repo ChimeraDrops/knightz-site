@@ -27,6 +27,30 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/home_elder_seasons_1201.jpg",
+    "caption": "Elder tree built in Blender, in spring flower, summer leaf, autumn colour with dark berries and bare winter branches",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_yew_winter_1201.jpg",
+    "caption": "Three yew variants built in Blender in winter, mature, young and old, evergreen needles all year",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_shields.jpg",
+    "caption": "One round limewood shield, six of its seven painted designs",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_groundcover_1027.jpg",
+    "caption": "Sword and shield on a woodland floor, ground cover set onto the slope",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_plum_seasons_1130.jpg",
     "caption": "Cultivated plum built in Blender, shown in spring blossom, summer leaf, autumn colour and winter",
     "size": "wide"
@@ -484,12 +508,6 @@
     "group": "Characters",
     "src": "assets/img/gallery/bedwyr_final.jpg",
     "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_shields.jpg",
-    "caption": "One round limewood shield, six of its seven painted designs",
     "size": "wide"
   },
   {
@@ -1017,12 +1035,6 @@
     "group": "World",
     "src": "assets/img/gallery/devlog34_groundcover_before_after_1026.jpg",
     "caption": "Ground cover before and after the reshape, Dev Log #34",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_groundcover_1027.jpg",
-    "caption": "Sword and shield on a woodland floor, ground cover set onto the slope",
     "size": "wide"
   },
   {
