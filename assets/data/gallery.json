@@ -1,5 +1,12 @@
 [
   {
+    "group": "Pipeline",
+    "src": "assets/img/gallery/devlog66_demo_build_1130.png",
+    "caption": "Combat demo checklist and the first packaged build, Dev Log #66",
+    "size": "wide",
+    "contain": true
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
     "caption": "Owain against two brigands in the combat demo clearing, Dev Log #65",

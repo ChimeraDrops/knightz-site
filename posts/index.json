@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-11-30-the-first-packaged-build",
+    "title": "Dev Log #66: The first packaged build",
+    "date": "2026-11-30",
+    "summary": "The combat demo now builds as a standalone Windows game. Brigands step back in fear after a sever, a settings menu, a content warning and a problem report button went in, and the menus got their final art and font.",
+    "tags": [
+      "combat",
+      "ui",
+      "tech"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-11-29-the-demo-gets-a-front-door",
     "title": "Dev Log #65: The demo gets a front door",
     "date": "2026-11-29",
