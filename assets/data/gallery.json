@@ -1,6 +1,13 @@
 [
   {
     "group": "Pipeline",
+    "src": "assets/img/gallery/devlog67_sever_clips_1130.png",
+    "caption": "Sever clip recorder, first test fight and status, Dev Log #67",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Pipeline",
     "src": "assets/img/gallery/devlog66_demo_build_1130.png",
     "caption": "Combat demo checklist and the first packaged build, Dev Log #66",
     "size": "wide",
