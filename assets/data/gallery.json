@@ -27,6 +27,30 @@
     "contain": true
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_pedoak_autumn_1202.jpg",
+    "caption": "Four pedunculate oak variants built in Blender in autumn colour, young, mature, old and a dead standing trunk",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_longhouse_interior_1016.jpg",
+    "caption": "Longhouse interior under the thatched roof frame, built from timber and daub kit pieces",
+    "size": "wide"
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_bedwyr_combat.jpg",
+    "caption": "Sir Bedwyr, combat outfit concept",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_tysilio_head_1109.jpg",
+    "caption": "Brother Tysilio, front and side, long white hair and beard and the clouded eye",
+    "size": "wide"
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog65_sever_reaction_1127.jpg",
     "caption": "The brigand's arm sever reaction on the test floor, Dev Log #65",
@@ -254,12 +278,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_longhouse_interior_1016.jpg",
-    "caption": "Longhouse interior under the thatched roof frame, built from timber and daub kit pieces",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/home_pasture_oak_1020.jpg",
     "caption": "Open pasture with a lone oak on the environment test map in Unreal",
     "size": "wide"
@@ -288,18 +306,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_river_meander_1022.jpg",
     "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_bedwyr_combat.jpg",
-    "caption": "Sir Bedwyr, combat outfit concept",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/home_tysilio_head_1109.jpg",
-    "caption": "Brother Tysilio, front and side, long white hair and beard and the clouded eye",
     "size": "wide"
   },
   {
