@@ -27,6 +27,30 @@
     "size": "wide"
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_holly_seasons_1203.jpg",
+    "caption": "Two holly variants built in Blender, young and mature, in summer leaf and then in autumn with red berries",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_river_meander_1022.jpg",
+    "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/home_shields_1101.jpg",
+    "caption": "Painted round shields of Owain, Bedwyr and Cynan",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/tysilio_hair_beard.jpg",
+    "caption": "Brother Tysilio, finished head with long white hair and beard (Blender)",
+    "size": "wide"
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog65_demo_flow_1129.png",
     "caption": "Combat demo screens, mash penalties and the sever camera, Dev Log #65",
@@ -311,12 +335,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_river_meander_1022.jpg",
-    "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
     "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
     "size": "wide"
@@ -351,18 +369,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
     "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/home_shields_1101.jpg",
-    "caption": "Painted round shields of Owain, Bedwyr and Cynan",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/tysilio_hair_beard.jpg",
-    "caption": "Brother Tysilio, finished head with long white hair and beard (Blender)",
     "size": "wide"
   },
   {
