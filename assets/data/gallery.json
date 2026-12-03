@@ -1,5 +1,12 @@
 [
   {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog68_restless_unreal_1202.png",
+    "caption": "Restless figures in Unreal by body, and the demo world scenes, Dev Log #68",
+    "size": "wide",
+    "contain": true
+  },
+  {
     "group": "Pipeline",
     "src": "assets/img/gallery/devlog67_sever_clips_1130.png",
     "caption": "Sever clip recorder, first test fight and status, Dev Log #67",

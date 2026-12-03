@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #68: The Restless reach Unreal</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-02-the-restless-reach-unreal</link>
+<guid isPermaLink="false">2026-12-02-the-restless-reach-unreal</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<description>Twenty-five Restless figures are now in Unreal on the three base bodies, each with four levels of detail. The demo gets a plan for four short world scenes, starting with a winter night at the manor.</description>
+</item>
+<item>
 <title>Dev Log #67: Every sever saves a clip</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-01-every-sever-saves-a-clip</link>
 <guid isPermaLink="false">2026-12-01-every-sever-saves-a-clip</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-01-a-wolfhound-a-fox-and-the-first-sheep</guid>
 <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
 <description>A wolfhound (57 clips) and a red fox (49 clips) join the canine skeleton, and a ewe and a ram become the first animals on a new small herd skeleton with 22 clips each.</description>
-</item>
-<item>
-<title>Dev Log #38: Two dogs and a wolf in Unreal</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-10-31-two-dogs-and-a-wolf-in-unreal</link>
-<guid isPermaLink="false">2026-10-31-two-dogs-and-a-wolf-in-unreal</guid>
-<pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
-<description>A herding dog and a hound joined the wolf on the canine skeleton, with 37 and 58 clips solved from their own breed data. The wolf was rebuilt to 14,000 triangles, exported to Unreal with all 64 clips and given 15 sounds cut from real recordings.</description>
 </item>
 </channel></rss>
