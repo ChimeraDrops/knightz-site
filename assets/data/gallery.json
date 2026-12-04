@@ -28,6 +28,30 @@
     "contain": true
   },
   {
+    "group": "Animals",
+    "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
+    "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_chapel_village_1015.jpg",
+    "caption": "Stone chapel with thatched granaries and byres, built from kit pieces in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
+    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/bedwyr_final.jpg",
+    "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
+    "size": "wide"
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
     "caption": "Owain against two brigands in the combat demo clearing, Dev Log #65",
@@ -303,18 +327,6 @@
     "size": "wide"
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
-    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_chapel_village_1015.jpg",
-    "caption": "Stone chapel with thatched granaries and byres, built from kit pieces in Unreal",
-    "size": "wide"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/home_pasture_oak_1020.jpg",
     "caption": "Open pasture with a lone oak on the environment test map in Unreal",
@@ -535,12 +547,6 @@
     "group": "Concept art",
     "src": "assets/img/gallery/concept_manor.jpg",
     "caption": "The manor, overall concept and site plan",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/bedwyr_final.jpg",
-    "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
     "size": "wide"
   },
   {
