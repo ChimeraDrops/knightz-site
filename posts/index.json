@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-03-a-winter-watch-and-a-spring-pasture",
+    "title": "Dev Log #69: A winter watch and a spring pasture",
+    "date": "2026-12-03",
+    "summary": "The first two demo world scenes are built in Unreal: a winter watch on the palisade and a spring pasture where a herding dog brings back a stray ewe. The ewe and herding dog are now in Unreal.",
+    "tags": [
+      "cinematics",
+      "animals",
+      "unreal"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-02-the-restless-reach-unreal",
     "title": "Dev Log #68: The Restless reach Unreal",
     "date": "2026-12-02",

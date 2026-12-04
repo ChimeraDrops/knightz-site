@@ -1,5 +1,12 @@
 [
   {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog69_world_scenes_1203.png",
+    "caption": "Pasture scene timeline and demo world scene status, Dev Log #69",
+    "size": "wide",
+    "contain": true
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog68_restless_unreal_1202.png",
     "caption": "Restless figures in Unreal by body, and the demo world scenes, Dev Log #68",

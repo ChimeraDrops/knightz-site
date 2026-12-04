@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #69: A winter watch and a spring pasture</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-03-a-winter-watch-and-a-spring-pasture</link>
+<guid isPermaLink="false">2026-12-03-a-winter-watch-and-a-spring-pasture</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<description>The first two demo world scenes are built in Unreal: a winter watch on the palisade and a spring pasture where a herding dog brings back a stray ewe. The ewe and herding dog are now in Unreal.</description>
+</item>
+<item>
 <title>Dev Log #68: The Restless reach Unreal</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-02-the-restless-reach-unreal</link>
 <guid isPermaLink="false">2026-12-02-the-restless-reach-unreal</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-02-pigs-horses-and-deer</guid>
 <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
 <description>The goat completes the small herd, and a pig, a wild boar, a pony, a horse, a mule and three red deer join on three new family skeletons. Eighteen animals now carry 615 clips.</description>
-</item>
-<item>
-<title>Dev Log #39: A wolfhound, a fox and the first sheep</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-01-a-wolfhound-a-fox-and-the-first-sheep</link>
-<guid isPermaLink="false">2026-11-01-a-wolfhound-a-fox-and-the-first-sheep</guid>
-<pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
-<description>A wolfhound (57 clips) and a red fox (49 clips) join the canine skeleton, and a ewe and a ram become the first animals on a new small herd skeleton with 22 clips each.</description>
 </item>
 </channel></rss>
