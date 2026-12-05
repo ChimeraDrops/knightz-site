@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #70: Wolves at the forest edge</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-04-wolves-at-the-forest-edge</link>
+<guid isPermaLink="false">2026-12-04-wolves-at-the-forest-edge</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+<description>A third world scene is built in Unreal: wolves break from an autumn wood and chase a red deer herd across open pasture. The stag and hind are now in Unreal on a new deer skeleton.</description>
+</item>
+<item>
 <title>Dev Log #69: A winter watch and a spring pasture</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-03-a-winter-watch-and-a-spring-pasture</link>
 <guid isPermaLink="false">2026-12-03-a-winter-watch-and-a-spring-pasture</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-03-birds-fish-and-a-clearing-to-fight-in</guid>
 <pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
 <description>A roe buck, an otter, a beaver, twelve birds and three fish complete all 36 planned animals with 898 clips, and a small combat demo level takes shape in Unreal.</description>
-</item>
-<item>
-<title>Dev Log #40: Pigs, horses and deer</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-02-pigs-horses-and-deer</link>
-<guid isPermaLink="false">2026-11-02-pigs-horses-and-deer</guid>
-<pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
-<description>The goat completes the small herd, and a pig, a wild boar, a pony, a horse, a mule and three red deer join on three new family skeletons. Eighteen animals now carry 615 clips.</description>
 </item>
 </channel></rss>

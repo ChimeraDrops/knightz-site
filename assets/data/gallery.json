@@ -1,6 +1,13 @@
 [
   {
     "group": "Animals",
+    "src": "assets/img/gallery/devlog70_deer_wolves_1204.png",
+    "caption": "Deer and wolves scene timeline, gallop speeds and scene stats, Dev Log #70",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Animals",
     "src": "assets/img/gallery/devlog69_world_scenes_1203.png",
     "caption": "Pasture scene timeline and demo world scene status, Dev Log #69",
     "size": "wide",
