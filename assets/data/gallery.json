@@ -28,6 +28,32 @@
     "contain": true
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_pedoak_winter_1205.jpg",
+    "caption": "Four pedunculate oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an old oak and a dead trunk",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
+    "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
+    "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
+    "caption": "Ox standing idle and grazing sets, Dev Log #36",
+    "size": "wide",
+    "contain": true
+  },
+  {
     "group": "Pipeline",
     "src": "assets/img/gallery/devlog66_demo_build_1130.png",
     "caption": "Combat demo checklist and the first packaged build, Dev Log #66",
@@ -361,12 +387,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
-    "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/home_grain_field_1024.jpg",
     "caption": "Ripe grain field under a cloudy sky on the environment test map",
     "size": "wide"
@@ -389,12 +409,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_ash_autumn_1122.jpg",
     "caption": "Three ash variants built in Blender in autumn: young, mature and old",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
-    "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
     "size": "wide"
   },
   {
@@ -575,13 +589,6 @@
     "src": "assets/img/gallery/home_wychelm_seasons_1116.jpg",
     "caption": "Mature wych elm built in Blender, shown in summer, autumn and winter",
     "size": "wide"
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
-    "caption": "Ox standing idle and grazing sets, Dev Log #36",
-    "size": "wide",
-    "contain": true
   },
   {
     "group": "Concept art",
