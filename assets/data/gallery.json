@@ -28,6 +28,29 @@
     "contain": true
   },
   {
+    "group": "Animals",
+    "src": "assets/img/gallery/home_deer_wolves_1206.jpg",
+    "caption": "Deer and wolves demo scene in Unreal, a herd of red deer running across an autumn meadow with wolves closing in from the forest edge",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_longhouse_thatch_1105.jpg",
+    "caption": "Small timber and daub longhouse with a hipped thatch roof, built from kit pieces",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_spathas.jpg",
+    "caption": "Spathas for Bedwyr, Owain and Gwalchmai, with the long and bone seaxes. All at the same scale.",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/owain_head_4view.jpg",
+    "caption": "Owain, textured head on the healthy male body, hair hidden"
+  },
+  {
     "group": "World",
     "src": "assets/img/gallery/home_pedoak_winter_1205.jpg",
     "caption": "Four pedunculate oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an old oak and a dead trunk",
@@ -323,12 +346,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_longhouse_thatch_1105.jpg",
-    "caption": "Small timber and daub longhouse with a hipped thatch roof, built from kit pieces",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/home_salwarpe_creek_1029.jpg",
     "caption": "Wading a shallow river under yellow willows, water test map",
     "size": "wide"
@@ -475,21 +492,10 @@
     "size": "wide"
   },
   {
-    "group": "Characters",
-    "src": "assets/img/gallery/owain_head_4view.jpg",
-    "caption": "Owain, textured head on the healthy male body, hair hidden"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/devlog23_household_props_1015.jpg",
     "caption": "Household props kit: hearths, beds, benches, chests and lights, Dev Log #23",
     "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_spathas.jpg",
-    "caption": "Spathas for Bedwyr, Owain and Gwalchmai, with the long and bone seaxes. All at the same scale.",
-    "contain": true
   },
   {
     "group": "World",
