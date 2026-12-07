@@ -28,6 +28,32 @@
     "contain": true
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_sessileoak_winter_1207.jpg",
+    "caption": "Four sessile oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an irregular oak and a coppiced oak with several stems",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_spears_bow.jpg",
+    "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
+    "contain": true
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
+    "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hazel_woodland_1106.jpg",
+    "caption": "Hazel woodland with ferns, grass tufts and leaf litter on the environment test map",
+    "size": "wide"
+  },
+  {
     "group": "Animals",
     "src": "assets/img/gallery/home_deer_wolves_1206.jpg",
     "caption": "Deer and wolves demo scene in Unreal, a herd of red deer running across an autumn meadow with wolves closing in from the forest edge",
@@ -308,12 +334,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_hazel_woodland_1106.jpg",
-    "caption": "Hazel woodland with ferns, grass tufts and leaf litter on the environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog22_longhouse_states_1014.jpg",
     "caption": "One longhouse in new, weathered, snow, rotten and charred states, Dev Log #22",
     "size": "wide"
@@ -458,12 +478,6 @@
     "src": "assets/img/gallery/home_alder_autumn_1120.jpg",
     "caption": "Three alder variants built in Blender in autumn: young, mature and old",
     "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_spears_bow.jpg",
-    "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
-    "contain": true
   },
   {
     "group": "Tools",
@@ -750,13 +764,6 @@
     "src": "assets/img/gallery/home_rowan_autumn_1112.jpg",
     "caption": "Three rowan tree variants built in Blender, young, mature and old, in autumn leaf",
     "size": "wide"
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
-    "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
-    "size": "wide",
-    "contain": true
   },
   {
     "group": "World",
