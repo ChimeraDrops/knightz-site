@@ -29,6 +29,29 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/home_willow_winter_1208.jpg",
+    "caption": "Four willow tree variants built in Blender, winter, bare weeping branches",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_shield_damage.jpg",
+    "caption": "Round shield, intact and two damage states"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/cadoc_skin_hair.jpg",
+    "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
+    "caption": "Hay meadow by the river on the environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_sessileoak_winter_1207.jpg",
     "caption": "Four sessile oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an irregular oak and a coppiced oak with several stems",
     "size": "wide",
@@ -449,12 +472,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
-    "caption": "Hay meadow by the river on the environment test map",
-    "size": "wide"
-  },
-  {
     "group": "Concept art",
     "src": "assets/img/gallery/concept_manor_house_kit.jpg",
     "caption": "Manor house modular building kit, post-Roman Britain"
@@ -519,11 +536,6 @@
   },
   {
     "group": "Characters",
-    "src": "assets/img/gallery/cadoc_skin_hair.jpg",
-    "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
-  },
-  {
-    "group": "Characters",
     "src": "assets/img/gallery/devlog55_attack_aim_1118.png",
     "caption": "Owain's strikes now land on the target, Dev Log #55",
     "size": "wide",
@@ -547,11 +559,6 @@
     "src": "assets/img/gallery/devlog35_chapel_set_1027.jpg",
     "caption": "The chapel set, Dev Log #35",
     "contain": true
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_shield_damage.jpg",
-    "caption": "Round shield, intact and two damage states"
   },
   {
     "group": "Characters",
