@@ -29,6 +29,30 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/home_birch_winter_1209.jpg",
+    "caption": "Three birch variants built in Blender, winter: young, mature and a multi-stem clump",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_creek_bed_1107.jpg",
+    "caption": "A player character with a round shield on the grass beside a shallow, winding creek, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_manor_house_kit.jpg",
+    "caption": "Manor house modular building kit, post-Roman Britain"
+  },
+  {
+    "group": "Tools",
+    "src": "assets/img/gallery/tools_conditions.jpg",
+    "caption": "Work axe, billhook, sickle and spade, each new, worn and mended",
+    "size": "full"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_willow_winter_1208.jpg",
     "caption": "Four willow tree variants built in Blender, winter, bare weeping branches",
     "size": "wide",
@@ -351,12 +375,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_creek_bed_1107.jpg",
-    "caption": "A player character with a round shield on the grass beside a shallow, winding creek, environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog22_longhouse_states_1014.jpg",
     "caption": "One longhouse in new, weathered, snow, rotten and charred states, Dev Log #22",
     "size": "wide"
@@ -472,11 +490,6 @@
     "size": "wide"
   },
   {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_manor_house_kit.jpg",
-    "caption": "Manor house modular building kit, post-Roman Britain"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog57_strike_distance_1120.png",
     "caption": "Distance to the brigand at each hit, Dev Log #57",
@@ -495,12 +508,6 @@
     "src": "assets/img/gallery/home_alder_autumn_1120.jpg",
     "caption": "Three alder variants built in Blender in autumn: young, mature and old",
     "size": "wide"
-  },
-  {
-    "group": "Tools",
-    "src": "assets/img/gallery/tools_conditions.jpg",
-    "caption": "Work axe, billhook, sickle and spade, each new, worn and mended",
-    "size": "full"
   },
   {
     "group": "Characters",
