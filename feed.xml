@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #71: Owain's new guard footwork</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-09-owains-new-guard-footwork</link>
+<guid isPermaLink="false">2026-12-09-owains-new-guard-footwork</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<description>Owain's guard and run movement now comes from purchased sword and shield motion capture, with the shield fixed, speeds matched to the feet and no foot slide. A first sound library is sorted for combat and the world scenes.</description>
+</item>
+<item>
 <title>Dev Log #70: Wolves at the forest edge</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-04-wolves-at-the-forest-edge</link>
 <guid isPermaLink="false">2026-12-04-wolves-at-the-forest-edge</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-04-owains-sword-arm-clip-by-clip</guid>
 <pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
 <description>All 51 of Owain's combat action slots now play his own clips, all 76 of his demo clips are in Blender for a hand audit after a round trip check, and a new rule sets how he carries sword and shield.</description>
-</item>
-<item>
-<title>Dev Log #41: Birds, fish and a clearing to fight in</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-03-birds-fish-and-a-clearing-to-fight-in</link>
-<guid isPermaLink="false">2026-11-03-birds-fish-and-a-clearing-to-fight-in</guid>
-<pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
-<description>A roe buck, an otter, a beaver, twelve birds and three fish complete all 36 planned animals with 898 clips, and a small combat demo level takes shape in Unreal.</description>
 </item>
 </channel></rss>

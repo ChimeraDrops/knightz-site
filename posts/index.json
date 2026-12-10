@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-09-owains-new-guard-footwork",
+    "title": "Dev Log #71: Owain's new guard footwork",
+    "date": "2026-12-09",
+    "summary": "Owain's guard and run movement now comes from purchased sword and shield motion capture, with the shield fixed, speeds matched to the feet and no foot slide. A first sound library is sorted for combat and the world scenes.",
+    "tags": [
+      "animation",
+      "combat",
+      "audio"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-04-wolves-at-the-forest-edge",
     "title": "Dev Log #70: Wolves at the forest edge",
     "date": "2026-12-04",

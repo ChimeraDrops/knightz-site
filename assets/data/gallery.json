@@ -1,5 +1,12 @@
 [
   {
+    "group": "Animation",
+    "src": "assets/img/gallery/devlog71_guard_footwork_1209.png",
+    "caption": "Owain's guard and run speeds, clip fix results and sound library tiers, Dev Log #71",
+    "size": "wide",
+    "contain": true
+  },
+  {
     "group": "Animals",
     "src": "assets/img/gallery/devlog70_deer_wolves_1204.png",
     "caption": "Deer and wolves scene timeline, gallop speeds and scene stats, Dev Log #70",
