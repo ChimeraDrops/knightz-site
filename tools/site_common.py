@@ -25,6 +25,7 @@ def nav(p, current=""):
     </a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav-links">
+      <li><a href="{p}demo.html"{cur('demo')}>Play Demo</a></li>
       <li><a href="{p}index.html#game">The Game</a></li>
       <li><a href="{p}lore.html"{cur('lore')}>Lore</a></li>
       <li><a href="{p}index.html#world">World</a></li>
