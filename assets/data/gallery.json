@@ -1,5 +1,17 @@
 [
   {
+    "group": "World",
+    "src": "assets/img/gallery/devlog73_demo_cover_1210.jpg",
+    "caption": "KnightZ: The Failing Light Combat Demo, out now on itch.io, Dev Log #73",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog73_demo_fight_1210.jpg",
+    "caption": "Owain in guard against a lunging brigand at the autumn forest edge, Dev Log #73",
+    "size": "wide"
+  },
+  {
     "group": "Pipeline",
     "src": "assets/img/gallery/devlog72_new_sounds_1210.png",
     "caption": "Sound effects made, picked and added to the demo build, Dev Log #72",

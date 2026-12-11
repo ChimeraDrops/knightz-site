@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-10-the-combat-demo-is-out",
+    "title": "Dev Log #73: The combat demo is out",
+    "date": "2026-12-10",
+    "summary": "The KnightZ combat demo is free on itch.io for Windows. Three waves of brigands at an autumn forest edge, with a freer lock-on, tougher brigands, key bindings and a proper ending since the last dev log.",
+    "tags": [
+      "demo",
+      "combat",
+      "release"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-10-new-sounds-and-an-autumn-forest-edge",
     "title": "Dev Log #72: New sounds and an autumn forest edge",
     "date": "2026-12-10",

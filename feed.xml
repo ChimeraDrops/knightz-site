@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #73: The combat demo is out</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-10-the-combat-demo-is-out</link>
+<guid isPermaLink="false">2026-12-10-the-combat-demo-is-out</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>The KnightZ combat demo is free on itch.io for Windows. Three waves of brigands at an autumn forest edge, with a freer lock-on, tougher brigands, key bindings and a proper ending since the last dev log.</description>
+</item>
+<item>
 <title>Dev Log #72: New sounds and an autumn forest edge</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-10-new-sounds-and-an-autumn-forest-edge</link>
 <guid isPermaLink="false">2026-12-10-new-sounds-and-an-autumn-forest-edge</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-06-a-heavy-combo-that-leaves-the-ground</guid>
 <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
 <description>Owain's heavy attack now opens a three-swing combo: a downward cut, a shield smash and a jumping spin, all approved. The shield bash was rebuilt by hand and a push kick is in progress.</description>
-</item>
-<item>
-<title>Dev Log #43: A three-strike chain and a heavy cut</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-05-a-three-strike-chain-and-a-heavy-cut</link>
-<guid isPermaLink="false">2026-11-05-a-three-strike-chain-and-a-heavy-cut</guid>
-<pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
-<description>33 of Owain's 76 clips pass the hand audit. His three light attacks now chain into one combo with set click windows, and the heavy attack's downswing is rebuilt from key poses and approved.</description>
 </item>
 </channel></rss>
