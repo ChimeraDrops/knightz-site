@@ -1,5 +1,24 @@
 [
   {
+    "group": "Pipeline",
+    "src": "assets/img/gallery/devlog72_new_sounds_1210.png",
+    "caption": "Sound effects made, picked and added to the demo build, Dev Log #72",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog72_fall_edge_view_1210.jpg",
+    "caption": "The demo fight at an autumn forest edge in Unreal, player view, Dev Log #72",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog72_fall_edge_ring_1210.jpg",
+    "caption": "Overview of the demo fight ring at the autumn forest edge, Dev Log #72",
+    "size": "wide"
+  },
+  {
     "group": "Animation",
     "src": "assets/img/gallery/devlog71_guard_footwork_1209.png",
     "caption": "Owain's guard and run speeds, clip fix results and sound library tiers, Dev Log #71",

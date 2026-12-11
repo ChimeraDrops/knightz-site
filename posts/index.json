@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-10-new-sounds-and-an-autumn-forest-edge",
+    "title": "Dev Log #72: New sounds and an autumn forest edge",
+    "date": "2026-12-10",
+    "summary": "The combat demo has its first full set of sound effects: swings, hits, voices, footsteps and menu sounds, made in house and picked by ear. The demo fight moved to an autumn forest edge under a normal daytime sky.",
+    "tags": [
+      "audio",
+      "combat",
+      "world"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-09-owains-new-guard-footwork",
     "title": "Dev Log #71: Owain's new guard footwork",
     "date": "2026-12-09",

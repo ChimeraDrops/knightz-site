@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #72: New sounds and an autumn forest edge</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-10-new-sounds-and-an-autumn-forest-edge</link>
+<guid isPermaLink="false">2026-12-10-new-sounds-and-an-autumn-forest-edge</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>The combat demo has its first full set of sound effects: swings, hits, voices, footsteps and menu sounds, made in house and picked by ear. The demo fight moved to an autumn forest edge under a normal daytime sky.</description>
+</item>
+<item>
 <title>Dev Log #71: Owain's new guard footwork</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-09-owains-new-guard-footwork</link>
 <guid isPermaLink="false">2026-12-09-owains-new-guard-footwork</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-05-a-three-strike-chain-and-a-heavy-cut</guid>
 <pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
 <description>33 of Owain's 76 clips pass the hand audit. His three light attacks now chain into one combo with set click windows, and the heavy attack's downswing is rebuilt from key poses and approved.</description>
-</item>
-<item>
-<title>Dev Log #42: Owain's sword arm, clip by clip</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-04-owains-sword-arm-clip-by-clip</link>
-<guid isPermaLink="false">2026-11-04-owains-sword-arm-clip-by-clip</guid>
-<pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
-<description>All 51 of Owain's combat action slots now play his own clips, all 76 of his demo clips are in Blender for a hand audit after a round trip check, and a new rule sets how he carries sword and shield.</description>
 </item>
 </channel></rss>
