@@ -31,6 +31,25 @@
     "size": "wide"
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_ash_winter_1210.jpg",
+    "caption": "Three ash variants built in Blender, winter: young, mature and old",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_combat_block_1129.jpg",
+    "caption": "The player character blocks a brigand's swing with a round shield in the combat demo, sparks flying from the clash",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
+    "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
+    "size": "wide"
+  },
+  {
     "group": "Animation",
     "src": "assets/img/gallery/devlog71_guard_footwork_1209.png",
     "caption": "Owain's guard and run speeds, clip fix results and sound library tiers, Dev Log #71",
@@ -334,12 +353,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
-    "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog64_offence_runs_1128.png",
     "caption": "Test fight results as each offence rule was added, Dev Log #64",
@@ -371,12 +384,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_apple_seasons_1129.jpg",
     "caption": "Cultivated apple tree built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/home_combat_block_1129.jpg",
-    "caption": "The player character blocks a brigand's swing with a round shield in the combat demo, sparks flying from the clash",
     "size": "wide"
   },
   {

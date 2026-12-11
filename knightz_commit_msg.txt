@@ -1,0 +1,9 @@
+Demo SEO: demo.html landing page, structured data, share card, sitemap, Play Demo in every menu
+
+- New demo.html: free combat demo page with VideoGame + SoftwareApplication JSON-LD, canonical, Open Graph and Twitter tags, controls, FAQ
+- assets/img/og-demo.jpg 1200x630 share card; homepage title, description, canonical, absolute og:image and VideoGame JSON-LD
+- sitemap.xml adds demo.html
+- Play Demo nav link on all pages (site_common.py updated, roadmap and video pages rebuilt)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01UV1kx1tBMcjtbGh4fFycW5
