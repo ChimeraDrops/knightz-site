@@ -32,6 +32,25 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/home_alder_winter_1212.jpg",
+    "caption": "Three alder variants built in Blender, winter: young, mature and old",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hall_firelight_1031.jpg",
+    "caption": "Inside the aisled hall, lit by the long hearth, with benches, wall shields and the high table",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_rea_brook_wading_1103.jpg",
+    "caption": "Wading the Rea Brook with sword and shield, the water reacting around the player, water test map",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_ash_winter_1210.jpg",
     "caption": "Three ash variants built in Blender, winter: young, mature and old",
     "size": "wide",
@@ -335,12 +354,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_hall_firelight_1031.jpg",
-    "caption": "Inside the aisled hall, lit by the long hearth, with benches, wall shields and the high table",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/home_outfits_1026.jpg",
     "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
@@ -474,12 +487,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_blackthorn_seasons_1124.jpg",
     "caption": "Blackthorn built in Blender, the same bush in spring blossom, summer leaf, autumn colour and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_rea_brook_wading_1103.jpg",
-    "caption": "Wading the Rea Brook with sword and shield, the water reacting around the player, water test map",
     "size": "wide"
   },
   {
