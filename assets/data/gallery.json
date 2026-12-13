@@ -32,6 +32,25 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/home_rowan_winter_1213.jpg",
+    "caption": "Three rowan variants built in Blender in winter, young, mature and old, with bare grey branches",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_chapel_village_1015.jpg",
+    "caption": "Stone chapel with thatched granaries and byres, built from kit pieces in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
+    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_alder_winter_1212.jpg",
     "caption": "Three alder variants built in Blender, winter: young, mature and old",
     "size": "wide",
@@ -236,18 +255,6 @@
     "group": "Animals",
     "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
     "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_chapel_village_1015.jpg",
-    "caption": "Stone chapel with thatched granaries and byres, built from kit pieces in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
-    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
     "size": "wide"
   },
   {
