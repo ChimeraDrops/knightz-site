@@ -32,6 +32,25 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/home_hazel_winter_1214.jpg",
+    "caption": "Five hazel variants built in Blender in winter, from a cut coppice stool to a single-stemmed standard",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_outfits_1026.jpg",
+    "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_longhouse_interior_1016.jpg",
+    "caption": "Longhouse interior under the thatched roof frame, built from timber and daub kit pieces",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_rowan_winter_1213.jpg",
     "caption": "Three rowan variants built in Blender in winter, young, mature and old, with bare grey branches",
     "size": "wide",
@@ -307,12 +326,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_longhouse_interior_1016.jpg",
-    "caption": "Longhouse interior under the thatched roof frame, built from timber and daub kit pieces",
-    "size": "wide"
-  },
-  {
     "group": "Concept art",
     "src": "assets/img/gallery/concept_bedwyr_combat.jpg",
     "caption": "Sir Bedwyr, combat outfit concept",
@@ -358,12 +371,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_plum_seasons_1130.jpg",
     "caption": "Cultivated plum built in Blender, shown in spring blossom, summer leaf, autumn colour and winter",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/home_outfits_1026.jpg",
-    "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
     "size": "wide"
   },
   {
