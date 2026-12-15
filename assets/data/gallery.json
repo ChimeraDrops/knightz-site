@@ -7,9 +7,42 @@
   },
   {
     "group": "Characters",
+    "src": "assets/img/gallery/owain_head_4view.jpg",
+    "caption": "Owain, textured head on the healthy male body, hair hidden"
+  },
+  {
+    "group": "Characters",
     "src": "assets/img/gallery/devlog73_demo_fight_1210.jpg",
     "caption": "Owain in guard against a lunging brigand at the autumn forest edge, Dev Log #73",
     "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_spathas.jpg",
+    "caption": "Spathas for Bedwyr, Owain and Gwalchmai, with the long and bone seaxes. All at the same scale.",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_brigand_camp_1215.jpg",
+    "caption": "The brigand camp at the autumn forest edge in the combat demo, Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/tysilio_skin_close.jpg",
+    "caption": "Brother Tysilio, skin detail and the cataract eye"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/home_shields_1101.jpg",
+    "caption": "Painted round shields of Owain, Bedwyr and Cynan",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_woodland_floor_1019.jpg",
+    "caption": "Woodland floor with hazel, ferns and leaf litter, Dev Log #27"
   },
   {
     "group": "Pipeline",
@@ -227,17 +260,6 @@
     "size": "wide"
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_spathas.jpg",
-    "caption": "Spathas for Bedwyr, Owain and Gwalchmai, with the long and bone seaxes. All at the same scale.",
-    "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/owain_head_4view.jpg",
-    "caption": "Owain, textured head on the healthy male body, hair hidden"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/home_pedoak_winter_1205.jpg",
     "caption": "Four pedunculate oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an old oak and a dead trunk",
@@ -298,12 +320,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_river_meander_1022.jpg",
     "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/home_shields_1101.jpg",
-    "caption": "Painted round shields of Owain, Bedwyr and Cynan",
     "size": "wide"
   },
   {
@@ -816,11 +832,6 @@
   },
   {
     "group": "Characters",
-    "src": "assets/img/gallery/tysilio_skin_close.jpg",
-    "caption": "Brother Tysilio, skin detail and the cataract eye"
-  },
-  {
-    "group": "Characters",
     "src": "assets/img/gallery/devlog33_period_footwear_1025.jpg",
     "caption": "Turnshoes, ankle boots and tall boots, Dev Log #33",
     "size": "wide"
@@ -1098,11 +1109,6 @@
     "caption": "Wolf turn-bend layer, degrees per bone, Dev Log #37",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog27_woodland_floor_1019.jpg",
-    "caption": "Woodland floor with hazel, ferns and leaf litter, Dev Log #27"
   },
   {
     "group": "Animals",
