@@ -1,5 +1,50 @@
 [
   {
+    "group": "Animals",
+    "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
+    "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_spears_bow.jpg",
+    "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
+    "caption": "Owain faces a brigand in the combat demo clearing, Dev Log #65",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog22_longhouse_unreal_1014.jpg",
+    "caption": "Longhouse wall and door in Unreal, Dev Log #22"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/bedwyr_final.jpg",
+    "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_pasture_fields_1019.jpg",
+    "caption": "Pasture rising to the crop fields, Dev Log #27"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/home_deer_wolves_1206.jpg",
+    "caption": "Deer and wolves demo scene in Unreal, a herd of red deer running across an autumn meadow with wolves closing in from the forest edge",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_hay_meadow_1019.jpg",
+    "caption": "Hay meadow by the river, Dev Log #27"
+  },
+  {
     "group": "World",
     "src": "assets/img/gallery/devlog73_demo_cover_1210.jpg",
     "caption": "KnightZ: The Failing Light Combat Demo, out now on itch.io, Dev Log #73",
@@ -229,12 +274,6 @@
     "contain": true
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_spears_bow.jpg",
-    "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
-    "contain": true
-  },
-  {
     "group": "Animals",
     "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
     "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
@@ -245,12 +284,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_hazel_woodland_1106.jpg",
     "caption": "Hazel woodland with ferns, grass tufts and leaf litter on the environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/home_deer_wolves_1206.jpg",
-    "caption": "Deer and wolves demo scene in Unreal, a herd of red deer running across an autumn meadow with wolves closing in from the forest edge",
     "size": "wide"
   },
   {
@@ -291,24 +324,6 @@
     "caption": "Combat demo checklist and the first packaged build, Dev Log #66",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
-    "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/bedwyr_final.jpg",
-    "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
-    "caption": "Owain against two brigands in the combat demo clearing, Dev Log #65",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -1362,11 +1377,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/devlog27_hay_meadow_1019.jpg",
-    "caption": "Hay meadow by the river, Dev Log #27"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog27_grain_field_1019.jpg",
     "caption": "Grain field, Dev Log #27",
     "size": "wide"
@@ -1382,11 +1392,6 @@
     "src": "assets/img/gallery/devlog22_build_site_1014.jpg",
     "caption": "Build site kit: outline, postholes, scaffold and materials, Dev Log #22",
     "size": "full"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog27_pasture_fields_1019.jpg",
-    "caption": "Pasture rising to the crop fields, Dev Log #27"
   },
   {
     "group": "World",
@@ -1447,11 +1452,6 @@
     "src": "assets/img/gallery/devlog24_body_lods_1016.png",
     "caption": "Female base body, triangles per level of detail, Dev Log #24",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog22_longhouse_unreal_1014.jpg",
-    "caption": "Longhouse wall and door in Unreal, Dev Log #22"
   },
   {
     "group": "Animation",
