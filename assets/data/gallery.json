@@ -1,5 +1,63 @@
 [
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_palisade_watch_1217.jpg",
+    "caption": "Winter watch on the manor palisade, demo world scene in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_shield_damage.jpg",
+    "caption": "Round shield, intact and two damage states"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
+    "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/cadoc_skin_hair.jpg",
+    "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_longhouse_thatch_1105.jpg",
+    "caption": "Small timber and daub longhouse with a hipped thatch roof, built from kit pieces",
+    "size": "wide"
+  },
+  {
+    "group": "Props",
+    "src": "assets/img/gallery/devlog35_carts_and_wagons_1027.jpg",
+    "caption": "Carts, wagons and their loads, Dev Log #35",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
+    "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Animation",
+    "src": "assets/img/gallery/devlog21_sword_guard_walk_1013.jpg",
+    "caption": "Sword guard walk with a relaxed wrist, Dev Log #21",
+    "contain": true
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
+    "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
+    "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
+  },
+  {
     "group": "Animals",
     "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
     "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
@@ -251,16 +309,6 @@
     "contain": true
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_shield_damage.jpg",
-    "caption": "Round shield, intact and two damage states"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/cadoc_skin_hair.jpg",
-    "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
     "caption": "Hay meadow by the river on the environment test map",
@@ -274,22 +322,9 @@
     "contain": true
   },
   {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
-    "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
-    "size": "wide",
-    "contain": true
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/home_hazel_woodland_1106.jpg",
     "caption": "Hazel woodland with ferns, grass tufts and leaf litter on the environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_longhouse_thatch_1105.jpg",
-    "caption": "Small timber and daub longhouse with a hipped thatch roof, built from kit pieces",
     "size": "wide"
   },
   {
@@ -298,18 +333,6 @@
     "caption": "Four pedunculate oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an old oak and a dead trunk",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
-    "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
-    "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
-    "size": "wide"
   },
   {
     "group": "Animals",
@@ -728,12 +751,6 @@
     "size": "wide"
   },
   {
-    "group": "Props",
-    "src": "assets/img/gallery/devlog35_carts_and_wagons_1027.jpg",
-    "caption": "Carts, wagons and their loads, Dev Log #35",
-    "contain": true
-  },
-  {
     "group": "Arms and armour",
     "src": "assets/img/gallery/arms_axes_relic.jpg",
     "caption": "Battle axe, mace, double axe and the giant-made Grendel Slayer. Same scale.",
@@ -981,12 +998,6 @@
   },
   {
     "group": "Animation",
-    "src": "assets/img/gallery/devlog21_sword_guard_walk_1013.jpg",
-    "caption": "Sword guard walk with a relaxed wrist, Dev Log #21",
-    "contain": true
-  },
-  {
-    "group": "Animation",
     "src": "assets/img/gallery/devlog43_heavy_swing_speed_1104.png",
     "caption": "Owain's heavy cut, blade speed per frame through the downswing, Dev Log #43",
     "size": "wide",
@@ -1023,11 +1034,6 @@
     "caption": "What Owain plays in the combat demo, before and after wiring, Dev Log #42",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
-    "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
   },
   {
     "group": "World",
