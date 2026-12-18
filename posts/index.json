@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-17-testing-a-comic-book-look",
+    "title": "Dev Log #74: Testing a comic book look",
+    "date": "2026-12-17",
+    "summary": "A style test on a copy of the demo level: a comic look with ink outlines and three light steps, scripted material conversion, and chunky leaf clumps for ten tree and shrub species that also run faster.",
+    "tags": [
+      "art",
+      "style",
+      "world",
+      "tech"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-10-the-combat-demo-is-out",
     "title": "Dev Log #73: The combat demo is out",
     "date": "2026-12-10",

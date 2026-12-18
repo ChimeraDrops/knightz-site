@@ -6,6 +6,13 @@
     "size": "wide"
   },
   {
+    "group": "World",
+    "src": "assets/img/gallery/devlog74_style_test_frametime_1217.png",
+    "caption": "Comic style test, frame time at eight fixed cameras, Dev Log #74",
+    "size": "wide",
+    "contain": true
+  },
+  {
     "group": "Arms and armour",
     "src": "assets/img/gallery/arms_shield_damage.jpg",
     "caption": "Round shield, intact and two damage states"
