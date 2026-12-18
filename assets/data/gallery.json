@@ -1,6 +1,53 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/home_fall_edge_duel_1218.jpg",
+    "caption": "Owain with sword and round shield facing a cloaked brigand in tall grass at the autumn forest edge, combat demo level in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
+    "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/tysilio_hair_beard.jpg",
+    "caption": "Brother Tysilio, finished head with long white hair and beard (Blender)",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
+    "caption": "Hay meadow by the river on the environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_shields.jpg",
+    "caption": "One round limewood shield, six of its seven painted designs",
+    "size": "wide"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
+    "caption": "Ox standing idle and grazing sets, Dev Log #36",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_manor_house_kit.jpg",
+    "caption": "Manor house modular building kit, post-Roman Britain"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hall_longhouses_1014.jpg",
+    "caption": "Timber and daub hall with a thatched roof, built from kit pieces in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_palisade_watch_1217.jpg",
     "caption": "Winter watch on the manor palisade, demo world scene in Unreal",
     "size": "wide"
@@ -58,11 +105,6 @@
     "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
-    "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
   },
   {
     "group": "Animals",
@@ -298,11 +340,6 @@
     "size": "wide"
   },
   {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_manor_house_kit.jpg",
-    "caption": "Manor house modular building kit, post-Roman Britain"
-  },
-  {
     "group": "Tools",
     "src": "assets/img/gallery/tools_conditions.jpg",
     "caption": "Work axe, billhook, sickle and spade, each new, worn and mended",
@@ -314,12 +351,6 @@
     "caption": "Four willow tree variants built in Blender, winter, bare weeping branches",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
-    "caption": "Hay meadow by the river on the environment test map",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -342,13 +373,6 @@
     "contain": true
   },
   {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
-    "caption": "Ox standing idle and grazing sets, Dev Log #36",
-    "size": "wide",
-    "contain": true
-  },
-  {
     "group": "Pipeline",
     "src": "assets/img/gallery/devlog66_demo_build_1130.png",
     "caption": "Combat demo checklist and the first packaged build, Dev Log #66",
@@ -365,12 +389,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_river_meander_1022.jpg",
     "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/tysilio_hair_beard.jpg",
-    "caption": "Brother Tysilio, finished head with long white hair and beard (Blender)",
     "size": "wide"
   },
   {
@@ -414,12 +432,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_yew_winter_1201.jpg",
     "caption": "Three yew variants built in Blender in winter, mature, young and old, evergreen needles all year",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_shields.jpg",
-    "caption": "One round limewood shield, six of its seven painted designs",
     "size": "wide"
   },
   {
@@ -472,12 +484,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_apple_seasons_1129.jpg",
     "caption": "Cultivated apple tree built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_hall_longhouses_1014.jpg",
-    "caption": "Timber and daub hall with a thatched roof, built from kit pieces in Unreal",
     "size": "wide"
   },
   {
