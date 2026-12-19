@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-18-grass-that-stays-put",
+    "title": "Dev Log #75: Grass that stays put",
+    "date": "2026-12-18",
+    "summary": "The chunky leaf pass passed its review in play. Grass no longer appears in a ring around the player in the comic style test level, for about 3 percent more frame time.",
+    "tags": [
+      "world",
+      "tech",
+      "style"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-17-testing-a-comic-book-look",
     "title": "Dev Log #74: Testing a comic book look",
     "date": "2026-12-17",

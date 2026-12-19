@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #75: Grass that stays put</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-18-grass-that-stays-put</link>
+<guid isPermaLink="false">2026-12-18-grass-that-stays-put</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>The chunky leaf pass passed its review in play. Grass no longer appears in a ring around the player in the comic style test level, for about 3 percent more frame time.</description>
+</item>
+<item>
 <title>Dev Log #74: Testing a comic book look</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-17-testing-a-comic-book-look</link>
 <guid isPermaLink="false">2026-12-17-testing-a-comic-book-look</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-08-two-finishers-built-as-paired-clips</guid>
 <pubDate>Sun, 08 Nov 2026 12:00:00 +0000</pubDate>
 <description>Owain's ground finisher and beheading cut are rebuilt with matching enemy clips, the crawling enemy gets five approach variants, and 44 of his 76 clips are approved.</description>
-</item>
-<item>
-<title>Dev Log #45: Severing cuts and a stricter joint check</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-07-severing-cuts-and-a-stricter-joint-check</link>
-<guid isPermaLink="false">2026-11-07-severing-cuts-and-a-stricter-joint-check</guid>
-<pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate>
-<description>Owain's severing attacks and push kick are rebuilt and approved, a stricter joint check now runs on every frame, and 42 of his 76 clips pass the hand audit.</description>
 </item>
 </channel></rss>

@@ -7,6 +7,13 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/devlog75_grass_draw_distance_1218.png",
+    "caption": "Grass draw distance in the comic style test level, before and after, with frame time at three test cameras, Dev Log #75",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
     "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
   },
