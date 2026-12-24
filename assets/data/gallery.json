@@ -1,6 +1,55 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/home_hall_firelight_1031.jpg",
+    "caption": "Inside the aisled hall, lit by the long hearth, with benches, wall shields and the high table",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_salwarpe_creek_1029.jpg",
+    "caption": "Wading a shallow river under yellow willows, water test map",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
+    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog33_outfits_lineup_1025.jpg",
+    "caption": "All twelve rebuilt outfits for the four women in the engine, Dev Log #33",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_yew_winter_1201.jpg",
+    "caption": "Three yew variants built in Blender in winter, mature, young and old, evergreen needles all year",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_river_meander_1022.jpg",
+    "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_owain_combat.jpg",
+    "caption": "Owain, combat outfit concept",
+    "size": "wide"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog41_roe_otter_beaver_1102.jpg",
+    "caption": "Roe buck, otter and beaver, Dev Log #41",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_fall_edge_duel_1218.jpg",
     "caption": "Owain with sword and round shield facing a cloaked brigand in tall grass at the autumn forest edge, combat demo level in Unreal",
     "size": "wide"
@@ -255,23 +304,11 @@
     "size": "wide"
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
-    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
-    "size": "wide"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/home_alder_winter_1212.jpg",
     "caption": "Three alder variants built in Blender, winter: young, mature and old",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_hall_firelight_1031.jpg",
-    "caption": "Inside the aisled hall, lit by the long hearth, with benches, wall shields and the high table",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -393,12 +430,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_river_meander_1022.jpg",
-    "caption": "River winding through open grassland with trees along the bank, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog65_demo_flow_1129.png",
     "caption": "Combat demo screens, mash penalties and the sever camera, Dev Log #65",
@@ -433,12 +464,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_elder_seasons_1201.jpg",
     "caption": "Elder tree built in Blender, in spring flower, summer leaf, autumn colour with dark berries and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_yew_winter_1201.jpg",
-    "caption": "Three yew variants built in Blender in winter, mature, young and old, evergreen needles all year",
     "size": "wide"
   },
   {
@@ -550,12 +575,6 @@
     "caption": "Next brigand clips under review, Dev Log #61",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_salwarpe_creek_1029.jpg",
-    "caption": "Wading a shallow river under yellow willows, water test map",
-    "size": "wide"
   },
   {
     "group": "Characters",
@@ -765,12 +784,6 @@
     "size": "wide"
   },
   {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_owain_combat.jpg",
-    "caption": "Owain, combat outfit concept",
-    "size": "wide"
-  },
-  {
     "group": "Arms and armour",
     "src": "assets/img/gallery/arms_axes_relic.jpg",
     "caption": "Battle axe, mace, double axe and the giant-made Grendel Slayer. Same scale.",
@@ -830,12 +843,6 @@
     "size": "wide"
   },
   {
-    "group": "Characters",
-    "src": "assets/img/gallery/devlog33_outfits_lineup_1025.jpg",
-    "caption": "All twelve rebuilt outfits for the four women in the engine, Dev Log #33",
-    "size": "wide"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/devlog23_oak_test_1015.jpg",
     "caption": "First Blender-built oak in Unreal, Dev Log #23",
@@ -874,13 +881,6 @@
     "src": "assets/img/gallery/home_hawthorn_seasons_1113.jpg",
     "caption": "Mature hawthorn built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
     "size": "wide"
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog41_roe_otter_beaver_1102.jpg",
-    "caption": "Roe buck, otter and beaver, Dev Log #41",
-    "size": "wide",
-    "contain": true
   },
   {
     "group": "Characters",
