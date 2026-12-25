@@ -1,6 +1,56 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/home_pasture_fields_1030.jpg",
+    "caption": "Grazed pasture with a lone oak, rising to crop fields and a track on the environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog72_fall_edge_view_1210.jpg",
+    "caption": "The demo fight at an autumn forest edge in Unreal, player view, Dev Log #72",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_outfits_1026.jpg",
+    "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_spathas.jpg",
+    "caption": "Spathas for Bedwyr, Owain and Gwalchmai, with the long and bone seaxes. All at the same scale.",
+    "contain": true
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
+    "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/bedwyr_final.jpg",
+    "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
+    "size": "wide"
+  },
+  {
+    "group": "Props",
+    "src": "assets/img/gallery/devlog35_farm_yard_props_1027.jpg",
+    "caption": "Farm and yard props, Dev Log #35",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_longhouse_interior_1016.jpg",
+    "caption": "Longhouse interior under the thatched roof frame, built from timber and daub kit pieces",
+    "size": "wide"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_rea_brook_wading_1103.jpg",
     "caption": "Wading the Rea Brook with sword and shield, the water reacting around the player, water test map",
     "size": "wide"
@@ -205,13 +255,6 @@
   },
   {
     "group": "Animals",
-    "src": "assets/img/gallery/devlog41_twelve_birds_1102.jpg",
-    "caption": "The twelve birds on the shared bird skeleton, Dev Log #41",
-    "size": "wide",
-    "contain": true
-  },
-  {
-    "group": "Animals",
     "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
     "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
     "size": "wide"
@@ -232,12 +275,6 @@
     "group": "World",
     "src": "assets/img/gallery/devlog22_longhouse_unreal_1014.jpg",
     "caption": "Longhouse wall and door in Unreal, Dev Log #22"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/bedwyr_final.jpg",
-    "caption": "Sir Bedwyr, final head with hooded lids, brows and beard",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -273,12 +310,6 @@
     "size": "wide"
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_spathas.jpg",
-    "caption": "Spathas for Bedwyr, Owain and Gwalchmai, with the long and bone seaxes. All at the same scale.",
-    "contain": true
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/home_brigand_camp_1215.jpg",
     "caption": "The brigand camp at the autumn forest edge in the combat demo, Unreal",
@@ -303,12 +334,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/devlog72_fall_edge_view_1210.jpg",
-    "caption": "The demo fight at an autumn forest edge in Unreal, player view, Dev Log #72",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog72_fall_edge_ring_1210.jpg",
     "caption": "Overview of the demo fight ring at the autumn forest edge, Dev Log #72",
     "size": "wide"
@@ -319,18 +344,6 @@
     "caption": "Five hazel variants built in Blender in winter, from a cut coppice stool to a single-stemmed standard",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/home_outfits_1026.jpg",
-    "caption": "The four women in their twelve rebuilt outfits, fitted gowns and open capes",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_longhouse_interior_1016.jpg",
-    "caption": "Longhouse interior under the thatched roof frame, built from timber and daub kit pieces",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -506,12 +519,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_plum_seasons_1130.jpg",
     "caption": "Cultivated plum built in Blender, shown in spring blossom, summer leaf, autumn colour and winter",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_pasture_fields_1030.jpg",
-    "caption": "Grazed pasture with a lone oak, rising to crop fields and a track on the environment test map in Unreal",
     "size": "wide"
   },
   {
@@ -950,13 +957,6 @@
     "group": "Animals",
     "src": "assets/img/gallery/devlog38_wolf_sound_cuts_1029.jpg",
     "caption": "Spectrograms of the 15 wolf sound cuts: howls, snarls, growls and bite grunts, Dev Log #38",
-    "size": "wide",
-    "contain": true
-  },
-  {
-    "group": "Props",
-    "src": "assets/img/gallery/devlog35_farm_yard_props_1027.jpg",
-    "caption": "Farm and yard props, Dev Log #35",
     "size": "wide",
     "contain": true
   },
