@@ -1,6 +1,54 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/devlog72_fall_edge_ring_1210.jpg",
+    "caption": "Overview of the demo fight ring at the autumn forest edge, Dev Log #72",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
+    "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Props",
+    "src": "assets/img/gallery/devlog35_carts_and_wagons_1027.jpg",
+    "caption": "Carts, wagons and their loads, Dev Log #35",
+    "contain": true
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_spears_bow.jpg",
+    "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
+    "contain": true
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
+    "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
+    "caption": "Owain faces a brigand in the combat demo clearing, Dev Log #65",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_longhouse_thatch_1105.jpg",
+    "caption": "Small timber and daub longhouse with a hipped thatch roof, built from kit pieces",
+    "size": "wide"
+  },
+  {
+    "group": "Tools",
+    "src": "assets/img/gallery/tools_conditions.jpg",
+    "caption": "Work axe, billhook, sickle and spade, each new, worn and mended",
+    "size": "full"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_pasture_fields_1030.jpg",
     "caption": "Grazed pasture with a lone oak, rising to crop fields and a track on the environment test map in Unreal",
     "size": "wide"
@@ -219,27 +267,9 @@
     "caption": "Round shield, intact and two damage states"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_moorland_stream_1102.jpg",
-    "caption": "A cloaked swordsman above a stream winding across upland moorland, environment test map in Unreal",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/cadoc_skin_hair.jpg",
     "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_longhouse_thatch_1105.jpg",
-    "caption": "Small timber and daub longhouse with a hipped thatch roof, built from kit pieces",
-    "size": "wide"
-  },
-  {
-    "group": "Props",
-    "src": "assets/img/gallery/devlog35_carts_and_wagons_1027.jpg",
-    "caption": "Carts, wagons and their loads, Dev Log #35",
-    "contain": true
   },
   {
     "group": "World",
@@ -252,24 +282,6 @@
     "src": "assets/img/gallery/devlog21_sword_guard_walk_1013.jpg",
     "caption": "Sword guard walk with a relaxed wrist, Dev Log #21",
     "contain": true
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/home_pasture_scene_1204.jpg",
-    "caption": "Spring pasture demo scene in Unreal, a herding dog running past grazing sheep and cattle with a longhouse behind",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_spears_bow.jpg",
-    "caption": "War spear, hunting spear, angon, 1.75 m yew bow, quiver, arrows and sling. Same scale.",
-    "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/devlog65_offence_fight_1128.jpg",
-    "caption": "Owain faces a brigand in the combat demo clearing, Dev Log #65",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -331,12 +343,6 @@
     "caption": "Sound effects made, picked and added to the demo build, Dev Log #72",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog72_fall_edge_ring_1210.jpg",
-    "caption": "Overview of the demo fight ring at the autumn forest edge, Dev Log #72",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -431,12 +437,6 @@
     "src": "assets/img/gallery/home_creek_bed_1107.jpg",
     "caption": "A player character with a round shield on the grass beside a shallow, winding creek, environment test map",
     "size": "wide"
-  },
-  {
-    "group": "Tools",
-    "src": "assets/img/gallery/tools_conditions.jpg",
-    "caption": "Work axe, billhook, sickle and spade, each new, worn and mended",
-    "size": "full"
   },
   {
     "group": "World",
