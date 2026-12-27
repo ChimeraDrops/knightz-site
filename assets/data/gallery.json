@@ -1,6 +1,53 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
+    "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/home_deer_wolves_1206.jpg",
+    "caption": "Deer and wolves demo scene in Unreal, a herd of red deer running across an autumn meadow with wolves closing in from the forest edge",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_shield_damage.jpg",
+    "caption": "Round shield, intact and two damage states"
+  },
+  {
+    "group": "Props",
+    "src": "assets/img/gallery/devlog35_chapel_set_1027.jpg",
+    "caption": "The chapel set, Dev Log #35",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_chapel_village_1015.jpg",
+    "caption": "Stone chapel with thatched granaries and byres, built from kit pieces in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog33_period_footwear_1025.jpg",
+    "caption": "Turnshoes, ankle boots and tall boots, Dev Log #33",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
+    "caption": "Hay meadow by the river on the environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/cadoc_expressions.jpg",
+    "caption": "Brother Cadoc, expression and speech shapes",
+    "size": "full"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/devlog72_fall_edge_ring_1210.jpg",
     "caption": "Overview of the demo fight ring at the autumn forest edge, Dev Log #72",
     "size": "wide"
@@ -219,12 +266,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_hay_meadow_1028.jpg",
-    "caption": "Hay meadow by the river on the environment test map",
-    "size": "wide"
-  },
-  {
     "group": "Arms and armour",
     "src": "assets/img/gallery/arms_shields.jpg",
     "caption": "One round limewood shield, six of its seven painted designs",
@@ -262,20 +303,9 @@
     "contain": true
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_shield_damage.jpg",
-    "caption": "Round shield, intact and two damage states"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/cadoc_skin_hair.jpg",
     "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
-    "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
-    "size": "wide"
   },
   {
     "group": "Animation",
@@ -292,12 +322,6 @@
     "group": "World",
     "src": "assets/img/gallery/devlog27_pasture_fields_1019.jpg",
     "caption": "Pasture rising to the crop fields, Dev Log #27"
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/home_deer_wolves_1206.jpg",
-    "caption": "Deer and wolves demo scene in Unreal, a herd of red deer running across an autumn meadow with wolves closing in from the forest edge",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -357,12 +381,6 @@
     "caption": "Three rowan variants built in Blender in winter, young, mature and old, with bare grey branches",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_chapel_village_1015.jpg",
-    "caption": "Stone chapel with thatched granaries and byres, built from kit pieces in Unreal",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -746,18 +764,6 @@
     "size": "wide"
   },
   {
-    "group": "Props",
-    "src": "assets/img/gallery/devlog35_chapel_set_1027.jpg",
-    "caption": "The chapel set, Dev Log #35",
-    "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/cadoc_expressions.jpg",
-    "caption": "Brother Cadoc, expression and speech shapes",
-    "size": "full"
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/devlog33_roman_piers_1025.jpg",
     "caption": "The ruined Roman bridge piers in the Severn, Dev Log #33"
@@ -893,12 +899,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_hawthorn_seasons_1113.jpg",
     "caption": "Mature hawthorn built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/devlog33_period_footwear_1025.jpg",
-    "caption": "Turnshoes, ankle boots and tall boots, Dev Log #33",
     "size": "wide"
   },
   {
