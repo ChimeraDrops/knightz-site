@@ -1,6 +1,52 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
+    "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_combat_block_1129.jpg",
+    "caption": "The player character takes a brigand's swing on a round shield on the combat test floor, blood drops on the ground and the brooch HUD in view",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/owain_head_4view.jpg",
+    "caption": "Owain, textured head on the healthy male body, hair hidden"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/cadoc_skin_hair.jpg",
+    "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_hall_longhouses_1014.jpg",
+    "caption": "Timber and daub hall with a thatched roof, built from kit pieces in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_reed_bank_1023.jpg",
+    "caption": "Reed beds and trees along a river bank, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_creek_bed_1107.jpg",
+    "caption": "A player character with a round shield on the grass beside a shallow, winding creek, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/bedwyr_expressions.jpg",
+    "caption": "Sir Bedwyr, facial shapes with the beard: angry, sad, pucker, funnel, snarl, surprise",
+    "size": "full"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_woodland_clearing_1108.jpg",
     "caption": "A player character with sword and round shield in a sunlit woodland clearing with grass tufts, leaf litter and a fallen log, environment test map",
     "size": "wide"
@@ -285,12 +331,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_hall_longhouses_1014.jpg",
-    "caption": "Timber and daub hall with a thatched roof, built from kit pieces in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/home_palisade_watch_1217.jpg",
     "caption": "Winter watch on the manor palisade, demo world scene in Unreal",
     "size": "wide"
@@ -301,11 +341,6 @@
     "caption": "Comic style test, frame time at eight fixed cameras, Dev Log #74",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/cadoc_skin_hair.jpg",
-    "caption": "Brother Cadoc, skin and Insular tonsure (Workbench)"
   },
   {
     "group": "Animation",
@@ -333,11 +368,6 @@
     "src": "assets/img/gallery/devlog73_demo_cover_1210.jpg",
     "caption": "KnightZ: The Failing Light Combat Demo, out now on itch.io, Dev Log #73",
     "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/owain_head_4view.jpg",
-    "caption": "Owain, textured head on the healthy male body, hair hidden"
   },
   {
     "group": "Characters",
@@ -397,18 +427,6 @@
     "contain": true
   },
   {
-    "group": "Characters",
-    "src": "assets/img/gallery/home_combat_block_1129.jpg",
-    "caption": "The player character blocks a brigand's swing with a round shield in the combat demo, sparks flying from the clash",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
-    "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
-    "size": "wide"
-  },
-  {
     "group": "Animation",
     "src": "assets/img/gallery/devlog71_guard_footwork_1209.png",
     "caption": "Owain's guard and run speeds, clip fix results and sound library tiers, Dev Log #71",
@@ -449,12 +467,6 @@
     "caption": "Three birch variants built in Blender, winter: young, mature and a multi-stem clump",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_creek_bed_1107.jpg",
-    "caption": "A player character with a round shield on the grass beside a shallow, winding creek, environment test map",
-    "size": "wide"
   },
   {
     "group": "World",
@@ -571,12 +583,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_apple_seasons_1129.jpg",
     "caption": "Cultivated apple tree built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_reed_bank_1023.jpg",
-    "caption": "Reed beds and trees along a river bank, environment test map",
     "size": "wide"
   },
   {
@@ -1073,12 +1079,6 @@
     "caption": "Animation clips per animal family, 36 animals and 898 clips, Dev Log #41",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/bedwyr_expressions.jpg",
-    "caption": "Sir Bedwyr, facial shapes with the beard: angry, sad, pucker, funnel, snarl, surprise",
-    "size": "full"
   },
   {
     "group": "Animals",
