@@ -1,6 +1,52 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/home_hazel_woodland_1106.jpg",
+    "caption": "Hazel woodland in summer leaf with ferns, grass tufts, a tree stump and leaf litter on the environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_groundcover_1027.jpg",
+    "caption": "A swordsman in a green cloak with sword and round shield on a woodland floor, ground cover set onto the slope",
+    "size": "wide"
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_manor_house_kit.jpg",
+    "caption": "Manor house modular building kit, post-Roman Britain"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
+    "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_confluence_1025.jpg",
+    "caption": "Stepping down to the river where the Rea Brook meets the Severn, environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/arms_shields.jpg",
+    "caption": "One round limewood shield, six of its seven painted designs",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/tysilio_hair_beard.jpg",
+    "caption": "Brother Tysilio, finished head with long white hair and beard (Blender)",
+    "size": "wide"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/cynan_topology.jpg",
+    "caption": "Cynan, expression topology, eye, mouth and chipped tooth",
+    "size": "full"
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_woodland_stream_1021.jpg",
     "caption": "Oak woodland with saplings along a shallow stream on the environment test map in Unreal",
     "size": "wide"
@@ -301,33 +347,11 @@
     "contain": true
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/devlog33_salwarpe_ford_1025.jpg",
-    "caption": "The Salinae ford, shallow water across the road over a gravel bar, Dev Log #33"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/tysilio_hair_beard.jpg",
-    "caption": "Brother Tysilio, finished head with long white hair and beard (Blender)",
-    "size": "wide"
-  },
-  {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/arms_shields.jpg",
-    "caption": "One round limewood shield, six of its seven painted designs",
-    "size": "wide"
-  },
-  {
     "group": "Animals",
     "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
     "caption": "Ox standing idle and grazing sets, Dev Log #36",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_manor_house_kit.jpg",
-    "caption": "Manor house modular building kit, post-Roman Britain"
   },
   {
     "group": "World",
@@ -484,12 +508,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_hazel_woodland_1106.jpg",
-    "caption": "Hazel woodland with ferns, grass tufts and leaf litter on the environment test map",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/home_pedoak_winter_1205.jpg",
     "caption": "Four pedunculate oak variants built in Blender in winter: a young oak still holding brown leaves, a broad bare mature oak, an old oak and a dead trunk",
     "size": "wide",
@@ -537,12 +555,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_elder_seasons_1201.jpg",
     "caption": "Elder tree built in Blender, in spring flower, summer leaf, autumn colour with dark berries and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_groundcover_1027.jpg",
-    "caption": "Sword and shield on a woodland floor, ground cover set onto the slope",
     "size": "wide"
   },
   {
@@ -1048,12 +1060,6 @@
     "caption": "The Severn ford, a gravel bar under the water from post to post, Dev Log #33"
   },
   {
-    "group": "Characters",
-    "src": "assets/img/gallery/cynan_topology.jpg",
-    "caption": "Cynan, expression topology, eye, mouth and chipped tooth",
-    "size": "full"
-  },
-  {
     "group": "Animation",
     "src": "assets/img/gallery/devlog42_walk_carry_checks_1103.png",
     "caption": "Owain's walk carry against the raw takes, Dev Log #42",
@@ -1288,12 +1294,6 @@
     "caption": "Every river and stream in the water test area, Dev Log #32",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_confluence_1025.jpg",
-    "caption": "Stepping down to the river where the Rea Brook meets the Severn, environment test map",
-    "size": "wide"
   },
   {
     "group": "World",
