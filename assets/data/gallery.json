@@ -6,21 +6,48 @@
     "size": "wide"
   },
   {
+    "group": "Characters",
+    "src": "assets/img/gallery/tysilio_skin_close.jpg",
+    "caption": "Brother Tysilio, skin detail and the cataract eye"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog33_roman_piers_1025.jpg",
+    "caption": "The ruined Roman bridge piers in the Severn, Dev Log #33"
+  },
+  {
     "group": "World",
     "src": "assets/img/gallery/devlog76_ink_gameplay_camera_1229.jpg",
     "caption": "The normal gameplay camera with the comic ash sky, Dev Log #76",
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/devlog76_ink_fight_view_1229.jpg",
-    "caption": "Owain and a brigand in the comic style test level, Dev Log #76",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog76_ink_owain_closeup_1229.jpg",
     "caption": "Owain up close, ink lines on eyes, mouth, ears and clothing edges, Dev Log #76",
+    "size": "wide"
+  },
+  {
+    "group": "Materials",
+    "src": "assets/img/gallery/devlog35_decals_1027.jpg",
+    "caption": "Nine new decals, Dev Log #35",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_brigand_camp_1215.jpg",
+    "caption": "The brigand camp at the autumn forest edge in the combat demo, Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog22_longhouse_unreal_1014.jpg",
+    "caption": "Longhouse wall and door in Unreal, Dev Log #22"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog76_ink_fight_view_1229.jpg",
+    "caption": "Owain and a brigand in the comic style test level, Dev Log #76",
     "size": "wide"
   },
   {
@@ -404,11 +431,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/devlog22_longhouse_unreal_1014.jpg",
-    "caption": "Longhouse wall and door in Unreal, Dev Log #22"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog27_pasture_fields_1019.jpg",
     "caption": "Pasture rising to the crop fields, Dev Log #27"
   },
@@ -428,17 +450,6 @@
     "src": "assets/img/gallery/devlog73_demo_fight_1210.jpg",
     "caption": "Owain in guard against a lunging brigand at the autumn forest edge, Dev Log #73",
     "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_brigand_camp_1215.jpg",
-    "caption": "The brigand camp at the autumn forest edge in the combat demo, Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/tysilio_skin_close.jpg",
-    "caption": "Brother Tysilio, skin detail and the cataract eye"
   },
   {
     "group": "World",
@@ -810,11 +821,6 @@
     "src": "assets/img/gallery/home_sessileoak_autumn_1118.jpg",
     "caption": "Four sessile oak variants built in Blender in autumn leaf: young, mature, wind-trimmed upland and multi-stem coppice",
     "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog33_roman_piers_1025.jpg",
-    "caption": "The ruined Roman bridge piers in the Severn, Dev Log #33"
   },
   {
     "group": "Characters",
@@ -1244,12 +1250,6 @@
     "src": "assets/img/gallery/devlog35_new_materials_1027.jpg",
     "caption": "Fifteen new surface materials, Dev Log #35",
     "size": "wide",
-    "contain": true
-  },
-  {
-    "group": "Materials",
-    "src": "assets/img/gallery/devlog35_decals_1027.jpg",
-    "caption": "Nine new decals, Dev Log #35",
     "contain": true
   },
   {
