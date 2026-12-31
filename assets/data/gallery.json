@@ -1,5 +1,49 @@
 [
   {
+    "group": "World",
+    "src": "assets/img/gallery/home_fall_edge_duel_1218.jpg",
+    "caption": "Owain with sword and round shield facing a cloaked brigand in tall grass at the autumn forest edge, combat demo level in Unreal",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_pasture_fields_1019.jpg",
+    "caption": "Pasture rising to the crop fields, Dev Log #27"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_hay_meadow_1019.jpg",
+    "caption": "Hay meadow by the river, Dev Log #27"
+  },
+  {
+    "group": "Characters",
+    "src": "assets/img/gallery/devlog17_outfits_lineup_a_1009.jpg",
+    "caption": "Casual outfits in Unreal, first half of the cast, Dev Log #17",
+    "size": "wide"
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_bedwyr_combat.jpg",
+    "caption": "Sir Bedwyr, combat outfit concept",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_woodland_floor_1019.jpg",
+    "caption": "Woodland floor with hazel, ferns and leaf litter, Dev Log #27"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog22_longhouse_states_1014.jpg",
+    "caption": "One longhouse in new, weathered, snow, rotten and charred states, Dev Log #22",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog33_moorland_streams_1025.jpg",
+    "caption": "High Country moorland streams cut into the hillside, Dev Log #33"
+  },
+  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog76_ink_before_after_1229.jpg",
     "caption": "Owain before (left) and after (right) the new ink lines, Dev Log #76",
@@ -392,12 +436,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/home_fall_edge_duel_1218.jpg",
-    "caption": "Owain with sword and round shield facing a cloaked brigand in tall grass at the autumn forest edge, combat demo level in Unreal",
-    "size": "wide"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog75_grass_draw_distance_1218.png",
     "caption": "Grass draw distance in the comic style test level, before and after, with frame time at three test cameras, Dev Log #75",
     "size": "wide",
@@ -431,16 +469,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/devlog27_pasture_fields_1019.jpg",
-    "caption": "Pasture rising to the crop fields, Dev Log #27"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog27_hay_meadow_1019.jpg",
-    "caption": "Hay meadow by the river, Dev Log #27"
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog73_demo_cover_1210.jpg",
     "caption": "KnightZ: The Failing Light Combat Demo, out now on itch.io, Dev Log #73",
     "size": "wide"
@@ -450,11 +478,6 @@
     "src": "assets/img/gallery/devlog73_demo_fight_1210.jpg",
     "caption": "Owain in guard against a lunging brigand at the autumn forest edge, Dev Log #73",
     "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog27_woodland_floor_1019.jpg",
-    "caption": "Woodland floor with hazel, ferns and leaf litter, Dev Log #27"
   },
   {
     "group": "Pipeline",
@@ -581,12 +604,6 @@
     "size": "wide"
   },
   {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_bedwyr_combat.jpg",
-    "caption": "Sir Bedwyr, combat outfit concept",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog65_sever_reaction_1127.jpg",
     "caption": "The brigand's arm sever reaction on the test floor, Dev Log #65",
@@ -656,12 +673,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_pear_seasons_1128.jpg",
     "caption": "Cultivated pear tree built in Blender, in spring blossom, summer leaf, autumn colour and bare winter branches",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog22_longhouse_states_1014.jpg",
-    "caption": "One longhouse in new, weathered, snow, rotten and charred states, Dev Log #22",
     "size": "wide"
   },
   {
@@ -880,12 +891,6 @@
     "group": "World",
     "src": "assets/img/gallery/home_birch_autumn_1115.jpg",
     "caption": "Three birch variants built in Blender, young, mature and a multi-stem clump, in autumn leaf",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
-    "src": "assets/img/gallery/devlog17_outfits_lineup_a_1009.jpg",
-    "caption": "Casual outfits in Unreal, first half of the cast, Dev Log #17",
     "size": "wide"
   },
   {
@@ -1300,11 +1305,6 @@
     "src": "assets/img/gallery/devlog33_salinae_flow_carve_map_1025.jpg",
     "caption": "Salinae from above: water, carved ground and flow all heading west, Dev Log #33",
     "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog33_moorland_streams_1025.jpg",
-    "caption": "High Country moorland streams cut into the hillside, Dev Log #33"
   },
   {
     "group": "World",
