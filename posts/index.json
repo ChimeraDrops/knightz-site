@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-31-the-whole-game-goes-comic",
+    "title": "Dev Log #77: The whole game goes comic",
+    "date": "2026-12-31",
+    "summary": "The comic look now covers the whole game, from characters and animals to water, blood and sky. The demo fight runs at 5.86 ms per frame, down from 10.71 ms, and six more animals are in Unreal.",
+    "tags": [
+      "art",
+      "style",
+      "tech",
+      "animals"
+    ],
+    "author": "KSUIE_Gaming"
+  },
+  {
     "slug": "2026-12-29-ink-lines-and-demo-0-3",
     "title": "Dev Log #76: Ink lines and demo 0.3",
     "date": "2026-12-29",

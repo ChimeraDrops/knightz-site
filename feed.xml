@@ -5,6 +5,13 @@
 <description>Daily development updates on KnightZ: The Failing Light by KSUIE_Gaming.</description>
 <language>en</language>
 <item>
+<title>Dev Log #77: The whole game goes comic</title>
+<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-31-the-whole-game-goes-comic</link>
+<guid isPermaLink="false">2026-12-31-the-whole-game-goes-comic</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>The comic look now covers the whole game, from characters and animals to water, blood and sky. The demo fight runs at 5.86 ms per frame, down from 10.71 ms, and six more animals are in Unreal.</description>
+</item>
+<item>
 <title>Dev Log #76: Ink lines and demo 0.3</title>
 <link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-12-29-ink-lines-and-demo-0-3</link>
 <guid isPermaLink="false">2026-12-29-ink-lines-and-demo-0-3</guid>
@@ -206,12 +213,5 @@
 <guid isPermaLink="false">2026-11-10-a-grapple-built-for-two-bodies</guid>
 <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
 <description>Owain's grapple struggle and shield shove escape are rebuilt as synced pairs with matching enemy clips. 51 of his 76 clips are approved.</description>
-</item>
-<item>
-<title>Dev Log #47: Takedowns and reactions to a defended attack</title>
-<link>https://chimeradrops.github.io/knightz-site/post.html?p=2026-11-09-takedowns-and-reactions-to-a-defended-attack</link>
-<guid isPermaLink="false">2026-11-09-takedowns-and-reactions-to-a-defended-attack</guid>
-<pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
-<description>Owain gets a pommel strike, two stealth thrusts, five reactions for parried and blocked attacks and a stamina stun. 49 of his 76 clips are approved.</description>
 </item>
 </channel></rss>

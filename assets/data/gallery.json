@@ -1,6 +1,13 @@
 [
   {
     "group": "World",
+    "src": "assets/img/gallery/devlog77_restyle_performance_1231.png",
+    "caption": "Frame time and texture memory before and after the full comic restyle, Dev Log #77",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_fall_edge_duel_1218.jpg",
     "caption": "Owain with sword and round shield facing a cloaked brigand in tall grass at the autumn forest edge, combat demo level in Unreal",
     "size": "wide"
