@@ -8,6 +8,49 @@
   },
   {
     "group": "World",
+    "src": "assets/img/gallery/devlog33_severn_ford_gravel_1025.jpg",
+    "caption": "The Severn ford, a gravel bar under the water from post to post, Dev Log #33"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog27_biome_map_1019.png",
+    "caption": "Biome map of the 3 km test area, Dev Log #27",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_grain_field_1024.jpg",
+    "caption": "Ripe grain field under a cloudy sky on the environment test map",
+    "size": "wide"
+  },
+  {
+    "group": "Props",
+    "src": "assets/img/gallery/devlog35_river_ruins_and_tools_1027.jpg",
+    "caption": "River pieces, Roman ruins and hand tools, Dev Log #35",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog22_kit_pieces_1014.jpg",
+    "caption": "All 116 timber, wall, door and roof kit pieces, Dev Log #22",
+    "contain": true
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog41_three_fish_1102.jpg",
+    "caption": "Eel, brown trout and pike, Dev Log #41",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog23_tree_variants_1015.png",
+    "caption": "Oak, ash and alder variants by height, Dev Log #23",
+    "contain": true
+  },
+  {
+    "group": "World",
     "src": "assets/img/gallery/home_fall_edge_duel_1218.jpg",
     "caption": "Owain with sword and round shield facing a cloaked brigand in tall grass at the autumn forest edge, combat demo level in Unreal",
     "size": "wide"
@@ -749,12 +792,6 @@
     "size": "wide"
   },
   {
-    "group": "World",
-    "src": "assets/img/gallery/home_grain_field_1024.jpg",
-    "caption": "Ripe grain field under a cloudy sky on the environment test map",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog58_brigand_reactions_1121.png",
     "caption": "Eight brigand hit reactions, one per attack, Dev Log #58",
@@ -934,20 +971,6 @@
     "size": "wide"
   },
   {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog41_three_fish_1102.jpg",
-    "caption": "Eel, brown trout and pike, Dev Log #41",
-    "size": "wide",
-    "contain": true
-  },
-  {
-    "group": "Props",
-    "src": "assets/img/gallery/devlog35_river_ruins_and_tools_1027.jpg",
-    "caption": "River pieces, Roman ruins and hand tools, Dev Log #35",
-    "size": "wide",
-    "contain": true
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog50_restless_wardrobe_1113.png",
     "caption": "The Restless wardrobe: torn garments, worn hair, ragged trousers and damaged Roman armour by base body, Dev Log #50",
@@ -1101,11 +1124,6 @@
     "caption": "Owain's three-strike light chain, branch frames and click windows, Dev Log #43",
     "size": "wide",
     "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog33_severn_ford_gravel_1025.jpg",
-    "caption": "The Severn ford, a gravel bar under the water from post to post, Dev Log #33"
   },
   {
     "group": "Animation",
@@ -1458,12 +1476,6 @@
   },
   {
     "group": "World",
-    "src": "assets/img/gallery/devlog27_biome_map_1019.png",
-    "caption": "Biome map of the 3 km test area, Dev Log #27",
-    "contain": true
-  },
-  {
-    "group": "World",
     "src": "assets/img/gallery/devlog27_groundcover_biomes_1019.png",
     "caption": "Ground cover instances by biome, Dev Log #27",
     "contain": true
@@ -1490,12 +1502,6 @@
     "group": "Animation",
     "src": "assets/img/gallery/devlog21_bow_jog_1013.jpg",
     "caption": "Bow jog with the bow in the left hand, Dev Log #21",
-    "contain": true
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog22_kit_pieces_1014.jpg",
-    "caption": "All 116 timber, wall, door and roof kit pieces, Dev Log #22",
     "contain": true
   },
   {
@@ -1527,12 +1533,6 @@
     "src": "assets/img/gallery/devlog17_hidden_under_clothes_1009.jpg",
     "caption": "Outfit in game, and the same character with outer layers removed, Dev Log #17",
     "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog23_tree_variants_1015.png",
-    "caption": "Oak, ash and alder variants by height, Dev Log #23",
-    "contain": true
   },
   {
     "group": "World",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-02",
+ "updated": "2027-01-01",
  "checklists": [
   {
    "slug": "heroes",
@@ -1033,7 +1033,7 @@
    "title": "Animals",
    "short": "Animals",
    "eyebrow": "Environmental NPCs",
-   "intro": "Every animal in KnightZ: livestock for the manor, dogs, wild game, birds and fish. 36 animals are rigged and animated in Blender on shared family skeletons, with gaits taken from published measurements where they exist. Each clip passes ground, foot-slide, joint and skin-stretch checks. The ox and cow are in Unreal; the rest go in together in one batch after review.",
+   "intro": "Every animal in KnightZ: livestock for the manor, dogs, wild game, birds and fish. 36 animals are rigged and animated in Blender on shared family skeletons, with gaits taken from published measurements where they exist. Each clip passes ground, foot-slide, joint and skin-stretch checks. Twelve are in Unreal: ox, cow, ewe, ram, goat, herding dog, hound, wolfhound, wolf, red fox, red deer stag and hind. The rest go in after review.",
    "cover": "assets/img/roadmap/animals/horse.jpg",
    "steps": [
     "Model and scale",
@@ -1098,7 +1098,7 @@
       },
       {
        "name": "Ewe",
-       "sub": "Small herd skeleton, 0.58 m at the shoulder, 22 clips with a full grazing set.",
+       "sub": "Small herd skeleton, 0.58 m at the shoulder, 22 clips with a full grazing set. In Unreal with 27 clips.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/ewe.jpg",
@@ -1113,12 +1113,12 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       },
       {
        "name": "Ram",
-       "sub": "Small herd skeleton, 0.62 m, curled horns, 22 clips.",
+       "sub": "Small herd skeleton, 0.62 m, curled horns, 22 clips. In Unreal with four levels of detail and a physics body.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/ram.jpg",
@@ -1133,12 +1133,12 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       },
       {
        "name": "Goat",
-       "sub": "Small herd skeleton, 0.66 m, 28 clips including high browse, headbutt and a rearing threat.",
+       "sub": "Small herd skeleton, 0.66 m, 28 clips including high browse, headbutt and a rearing threat. In Unreal with four levels of detail and a physics body.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/goat.jpg",
@@ -1153,7 +1153,7 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       },
       {
@@ -1303,7 +1303,7 @@
      "items": [
       {
        "name": "Herding dog",
-       "sub": "Canine skeleton with a face rig, 37 clips including the outrun, eye stalk and gather.",
+       "sub": "Canine skeleton with a face rig, 37 clips including the outrun, eye stalk and gather. In Unreal with 48 clips on the updated canine skeleton.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/herding-dog.jpg",
@@ -1318,12 +1318,12 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       },
       {
        "name": "Hound",
-       "sub": "Canine skeleton, 58 clips including scent trail, casting and the bay.",
+       "sub": "Canine skeleton, 58 clips including scent trail, casting and the bay. In Unreal with four levels of detail and a physics body.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/hound.jpg",
@@ -1338,12 +1338,12 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       },
       {
        "name": "Wolfhound",
-       "sub": "Canine skeleton, 0.84 m, 57 clips from gaits to rest, scent, calls and threats.",
+       "sub": "Canine skeleton, 0.84 m, 57 clips from gaits to rest, scent, calls and threats. In Unreal with four levels of detail and a physics body.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/wolfhound.jpg",
@@ -1358,7 +1358,7 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       }
      ]
@@ -1368,7 +1368,7 @@
      "items": [
       {
        "name": "Wolf",
-       "sub": "Canine skeleton with a face rig, 64 clips: gaits, flee turns, rest, calls, threats, leap attacks and death. In Unreal; re-import for the new shoulder layout to come.",
+       "sub": "Canine skeleton with a face rig, 64 clips: gaits, flee turns, rest, calls, threats, leap attacks and death. In Unreal, imported again on the updated canine skeleton with four levels of detail and a physics body.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/wolf.jpg",
@@ -1383,12 +1383,12 @@
         "done",
         "done",
         "done",
-        "wip"
+        "done"
        ]
       },
       {
        "name": "Red fox",
-       "sub": "Canine skeleton, 0.40 m, 49 clips including the sneak and the mouse pounce.",
+       "sub": "Canine skeleton, 0.40 m, 49 clips including the sneak and the mouse pounce. In Unreal with four levels of detail and a physics body.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/fox.jpg",
@@ -1403,7 +1403,7 @@
         "done",
         "done",
         "done",
-        "todo"
+        "done"
        ]
       },
       {
@@ -1428,7 +1428,7 @@
       },
       {
        "name": "Red deer stag",
-       "sub": "Deer skeleton, 1.26 m, 27 clips including the rut roar and an antler threat.",
+       "sub": "Deer skeleton, 1.26 m, 27 clips including the rut roar and an antler threat. In Unreal early with 34 clips and four levels of detail.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/stag.jpg",
@@ -1443,12 +1443,12 @@
         "done",
         "done",
         "todo",
-        "todo"
+        "done"
        ]
       },
       {
        "name": "Red deer hind",
-       "sub": "Deer skeleton, 1.15 m, 26 clips including the alarm bark.",
+       "sub": "Deer skeleton, 1.15 m, 26 clips including the alarm bark. In Unreal early with 33 clips and four levels of detail.",
        "imgs": [
         {
          "src": "assets/img/roadmap/animals/hind.jpg",
@@ -1463,7 +1463,7 @@
         "done",
         "done",
         "todo",
-        "todo"
+        "done"
        ]
       },
       {
