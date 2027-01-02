@@ -1,5 +1,55 @@
 [
   {
+    "group": "Characters",
+    "src": "assets/img/gallery/home_tysilio_head_1109.jpg",
+    "caption": "Brother Tysilio, front and side, long white hair and beard and the clouded eye",
+    "size": "wide"
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_holly_winter_1117.jpg",
+    "caption": "Young and mature holly built in Blender, winter leaf with red berries",
+    "size": "wide"
+  },
+  {
+    "group": "Arms and armour",
+    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
+    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
+    "size": "wide"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog41_roe_otter_beaver_1102.jpg",
+    "caption": "Roe buck, otter and beaver, Dev Log #41",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/devlog23_household_props_1015.jpg",
+    "caption": "Household props kit: hearths, beds, benches, chests and lights, Dev Log #23",
+    "size": "wide"
+  },
+  {
+    "group": "Concept art",
+    "src": "assets/img/gallery/concept_owain_combat.jpg",
+    "caption": "Owain, combat outfit concept",
+    "size": "wide"
+  },
+  {
+    "group": "Animals",
+    "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
+    "caption": "Ox standing idle and grazing sets, Dev Log #36",
+    "size": "wide",
+    "contain": true
+  },
+  {
+    "group": "World",
+    "src": "assets/img/gallery/home_yew_winter_1201.jpg",
+    "caption": "Three yew variants built in Blender in winter, mature, young and old, evergreen needles all year",
+    "size": "wide"
+  },
+  {
     "group": "World",
     "src": "assets/img/gallery/devlog77_restyle_performance_1231.png",
     "caption": "Frame time and texture memory before and after the full comic restyle, Dev Log #77",
@@ -401,24 +451,6 @@
   },
   {
     "group": "Characters",
-    "src": "assets/img/gallery/home_tysilio_head_1109.jpg",
-    "caption": "Brother Tysilio, front and side, long white hair and beard and the clouded eye",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_holly_winter_1117.jpg",
-    "caption": "Young and mature holly built in Blender, winter leaf with red berries",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/devlog23_household_props_1015.jpg",
-    "caption": "Household props kit: hearths, beds, benches, chests and lights, Dev Log #23",
-    "size": "wide"
-  },
-  {
-    "group": "Characters",
     "src": "assets/img/gallery/devlog17_cloaks_back_1009.jpg",
     "caption": "Cloaks from behind with Kawaii Physics, Dev Log #17",
     "size": "wide"
@@ -448,21 +480,9 @@
     "size": "wide"
   },
   {
-    "group": "Arms and armour",
-    "src": "assets/img/gallery/home_arms_kit_1104.jpg",
-    "caption": "Boar-crest spangenhelm, war horn, and gold and silver arm-rings",
-    "size": "wide"
-  },
-  {
     "group": "Characters",
     "src": "assets/img/gallery/devlog33_outfits_lineup_1025.jpg",
     "caption": "All twelve rebuilt outfits for the four women in the engine, Dev Log #33",
-    "size": "wide"
-  },
-  {
-    "group": "World",
-    "src": "assets/img/gallery/home_yew_winter_1201.jpg",
-    "caption": "Three yew variants built in Blender in winter, mature, young and old, evergreen needles all year",
     "size": "wide"
   },
   {
@@ -472,29 +492,9 @@
     "size": "wide"
   },
   {
-    "group": "Concept art",
-    "src": "assets/img/gallery/concept_owain_combat.jpg",
-    "caption": "Owain, combat outfit concept",
-    "size": "wide"
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog41_roe_otter_beaver_1102.jpg",
-    "caption": "Roe buck, otter and beaver, Dev Log #41",
-    "size": "wide",
-    "contain": true
-  },
-  {
     "group": "World",
     "src": "assets/img/gallery/devlog75_grass_draw_distance_1218.png",
     "caption": "Grass draw distance in the comic style test level, before and after, with frame time at three test cameras, Dev Log #75",
-    "size": "wide",
-    "contain": true
-  },
-  {
-    "group": "Animals",
-    "src": "assets/img/gallery/devlog36_ox_idle_graze_1028.jpg",
-    "caption": "Ox standing idle and grazing sets, Dev Log #36",
     "size": "wide",
     "contain": true
   },
